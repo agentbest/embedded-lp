@@ -367,6 +367,19 @@
   .abwhy b{display:block;font-weight:800;font-size:1.02rem;line-height:1.55;color:var(--ink)}
   .abwhy p{margin:6px 0 0;font-size:.94rem;line-height:1.8;color:var(--ink-soft)}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 <header class="nav">
@@ -426,6 +439,7 @@
         </p>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="試験台でセンサー基板を検証する組込みエンジニア" fetchpriority="high" decoding="async">
   </section>
 
   <!-- ============ WHY ============ -->
@@ -481,6 +495,7 @@
         <p class="src">出典：IDC Japan「国内IoT市場 産業分野別／テクノロジー別予測」。2023年〜2028年の年間平均成長率（CAGR）は8.0%。※ 将来予測であり、確定した数値ではありません。</p>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="オシロスコープで動作を確認する開発チーム" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ DESTINATION ============ -->
@@ -576,6 +591,7 @@
       </div>
       <p style="margin-top:22px;font-size:.86rem;color:var(--ink-faint)" class="rv">※ この翻訳ができているかどうかで、書類通過率が大きく変わります。書き方から一緒に整えます。</p>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="工場設備にセンサーを取り付けるエンジニア" loading="lazy" decoding="async">
   </section>
 
   <!-- ============ ROUTES ============ -->
