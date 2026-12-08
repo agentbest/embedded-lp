@@ -126,6 +126,9 @@
   }
   .brand small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.18em;color:var(--ink-faint);font-weight:600}
   .nav-links{display:flex;align-items:center;gap:24px}
+  /* 12/8 ヘッダーに「記事」を足した。項目を折り返さず、幅が足りない画面ではページ内リンク（#〜）を畳む */
+  .nav-links{gap:20px}.nav-links a{white-space:nowrap}
+  @media (max-width:1180px){.nav-links a[href^="#"]{display:none}}
   .nav-links a{font-size:.85rem;color:var(--ink-soft);font-weight:700}
   .nav-links a:hover{color:var(--accent)}
   .nav-links a.btn-primary,.nav-links a.btn-primary:hover{color:#fff}
@@ -394,6 +397,7 @@
       <a href="#skill">スキルの値付け</a>
       <a href="#routes">3つのルート</a>
       <a href="#faq">よくある質問</a>
+      <a href="https://www.kumikomitenshoku.com/career-media/">記事</a>
       <a href="https://calendly.com/r_matsuoka" target="_blank" rel="noopener" class="btn btn-primary">無料で年収診断</a>
     </nav>
   </div>
